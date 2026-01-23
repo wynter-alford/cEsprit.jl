@@ -6,14 +6,15 @@ $\begin{equation}\chi(t)\approx\sum_{k=1}^n\kappa_k e^{\lambda_k t}\end{equation
 
 ## Installation
 ```
-import Pkg; Pkg.add("url=")
+import Pkg; Pkg.add("url=https://github.com/wynter-alford/cESPRIT.jl")
 ```
 
 ## Usage
 Fitting a function `c(t)` with 6 modes, using 400 samples:
 ```
+using cESPRIT
 c(t) = exp(1im*t-abs(t)/2) + 2exp(-2im*t-3abs(t)/2)
-λ,κ = cesprit(c, 6, 0.2, 10.2, 400)
+λ,κ = cEsprit(c, 6, 0.2, 10.2, 400)
 ```
 
 ## The ESPRIT Algorithm

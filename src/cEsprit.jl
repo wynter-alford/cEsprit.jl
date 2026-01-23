@@ -13,9 +13,9 @@
 #  You should have received a copy of the GNU General Public License
 #  along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-module cEsprit
+module cESPRIT
 
-export cesprit
+export cEsprit
 
 using LinearAlgebra: svd, eigvals
 
@@ -27,7 +27,7 @@ using LinearAlgebra: svd, eigvals
     [1] Paulraj, A., R. Roy, and T. Kailath. “A Subspace Rotation Approach to Signal Parameter Estimation.” Proceedings of the IEEE 74, no. 7 (1986): 1044–46.
     https://doi.org/10.1109/PROC.1986.13583
 """
-function cesprit(χ::Function,n::Int,t0::Real,tf::Real,M::Int;L::Int=n+1)
+function cEsprit(χ::Function,n::Int,t0::Real,tf::Real,M::Int;L::Int=n+1)
     @assert M > L ≥ n+1     "Must have M > L ≥ n+1"
     @assert tf > t0     "Must have tf > t0"
 
