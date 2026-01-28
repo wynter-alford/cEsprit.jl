@@ -7,7 +7,7 @@ $$\chi(t)\approx\sum_{k=1}^n\kappa_k e^{\lambda_k t}$$
 
 ## Installation
 ```
-import Pkg; Pkg.add("url=https://github.com/wynter-alford/cESPRIT.jl")
+import Pkg; Pkg.add(url="https://github.com/wynter-alford/cESPRIT.jl")
 ```
 
 ## Usage
